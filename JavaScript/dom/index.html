@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Практика this</title>
+  </head>
+  <body>
+    <div class="wrapper">
+      <button id="btn1">btn1</button>
+      <button id="btn2">btn2</button>
+    </div>
+
+    <!-- <button onclick="click">btn2</button> -->
+    <script>
+      const btn = document.getElementById("btn1");
+      const btn2 = document.getElementById("btn2");
+
+      btn.addEventListener("click", click);
+      btn2.addEventListener("click", click);
+
+      function click() {
+        console.log(this.parentElement);
+      }
+    </script>
+  </body>
+</html>

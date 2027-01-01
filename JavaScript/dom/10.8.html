@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <h1>my friends table</h1>
+  <table>
+    <thead>
+      <tr>
+        <td>sd</td>
+        <td>sd</td>
+      </tr>
+    </thead>
+    <tbody id="tbody"></tbody>
+  </table>
+  <script>
+    const friends = ["Andrew", "Alex", "Roman"];
+    const tbody = document.getElementById("tbody");
+
+    function build() {
+      let str = '';
+      for(let i=0; i<friends.length; i++) {
+        str += `
+          <tr data-row=${i}>
+            <td data-name=${friends[i]}>${friends[i]}</td>
+          </tr>
+        `
+      }
+      return str
+    }
+    
+    tbody.innerHTML = build()
+    const tr = document.querySelectorAll("tr[data-row]");
+
+    tr.forEach(function(item) {
+      item.addEventListener("click", function() {
+        console.log(this);
+        let elem = document.createElement('td');
+        elem.textContent = `${item.getAttribute('data-row')}`;
+        item.append(elem)
+      })
+    })    
+  </script>
+</body>
+</html>

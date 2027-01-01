@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>11.1</title>
+  </head>
+  <body>
+    <h1>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam unde
+      distinctio sit suscipit vel doloribus eveniet tempore, id quia molestiae
+      voluptas nihil, porro possimus adipisci? Vero deleniti fugiat quis nemo?
+    </h1>
+    <script>
+      let theme = false;
+      let body = document.querySelector("body");
+
+      window.addEventListener("click", function () {
+        if (theme) {
+          alert(1);
+        } else {
+          body.style.background = "#000";
+          body.style.color = "#fff";
+        }
+      });
+    </script>
+  </body>
+</html>

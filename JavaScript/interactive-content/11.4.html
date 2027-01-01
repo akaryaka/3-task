@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>11.4</title>
+    <style>
+      .elem {
+        width: 50px;
+        height: 50px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="elem">Hello, world!</div>
+    <script>
+      const elem = document.querySelector(".elem");
+
+      function func(bg, listener) {
+        elem.style.backgroundColor = bg;
+        console.log(bg);
+        console.log(listener);
+      }
+
+      elem.addEventListener("mousedown", function (e) {
+        func("green", e);
+      });
+
+      elem.addEventListener("mouseover", function (e) {
+        func("red", e);
+      });
+
+      elem.addEventListener("mouseout", function (e) {
+        func("yellow", e);
+      });
+
+      elem.addEventListener("mouseup", function (e) {
+        func("blue", e);
+      });
+    </script>
+  </body>
+</html>
