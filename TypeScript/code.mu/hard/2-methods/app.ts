@@ -12,4 +12,7 @@ class Student {
   }
 }
 
+let student: Student = new Student();
+console.log(student); // получаем название класса и свойства
+
 export {};
